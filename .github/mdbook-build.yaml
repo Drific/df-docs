@@ -1,0 +1,45 @@
+name: Build mdBook and Commit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'book.toml'
+      - '.github/workflows/mdbook-build.yaml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install Rust toolchain (latest stable)
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install mdBook (latest)
+        run: |
+          cargo install mdbook
+
+      - name: Build book
+        run: |
+          mdbook build
+
+      - name: Commit built site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add book/
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: rebuild mdBook site"
+            git push
+          fi
