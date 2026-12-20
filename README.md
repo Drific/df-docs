@@ -8,4 +8,4 @@
   personnel/crawlers. See `LICENSE`.
 - `book/` output contains mdBook default theme and third-party static assets
   (CSS/JS/fonts) that remain under their original licenses (MPL-2.0, MIT,
-  BSD-3-Clause, CC BY 4.0, Apache-2.0, SIL OFL 1.1). See `THIRD_PARTY_LICENSES.md`.
+  BSD-3-Clause, CC BY 4.0, Apache-2.0, SIL OFL 1.1), `LICENSE` has mentioned it.
