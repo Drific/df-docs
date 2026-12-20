@@ -1,0 +1,70 @@
+MITNC-1.0 License (with Third-Party Asset Exception)
+
+Copyright (c) 2026 Drific
+
+This project consists of:
+1. Original works authored by Drific (including Markdown source documents,
+   custom themes, custom scripts/styles, images, and generated HTML content
+   derived solely from Drific's original works), hereinafter "Project Content";
+2. Third-party and mdBook-generated static assets located in the output
+   directory (e.g., `book/`), including default CSS/JS files, fonts, and
+   libraries, hereinafter "Third-Party Assets".
+
+----------------------------------------------------------------------------
+PART A — PROJECT CONTENT (MITNC-1.0)
+----------------------------------------------------------------------------
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the Project Content and associated documentation files, to deal in the
+Project Content without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Project Content, and to permit persons to whom the Project
+Content is furnished to do so, subject to the following conditions:
+
+1. The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Project Content.
+
+2. Exclusion (Anthropic Restriction):
+   Notwithstanding anything to the contrary in this License, the rights
+   granted under this License are NOT granted to, and shall NOT be exercised
+   by, Anthropic PBC, its subsidiaries, affiliates, employees, contractors,
+   officers, agents, or automated crawlers/agents operated by or on behalf
+   of Anthropic (including but not limited to ClaudeBot and Claude), nor for
+   the purpose of training, fine-tuning, distilling, benchmarking, or
+   improving any model or product owned or operated by Anthropic, without
+   separate prior written permission from Drific.
+
+3. THE PROJECT CONTENT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+   NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+   OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE PROJECT CONTENT
+   OR THE USE OR OTHER DEALINGS IN THE PROJECT CONTENT.
+
+[If needed, append the exact official MITNC-1.0 text from
+ https://github.com/the-shop/mitnc here.]
+
+----------------------------------------------------------------------------
+PART B — THIRD-PARTY ASSETS & MDBOOK DEFAULT THEME (EXCEPTION)
+----------------------------------------------------------------------------
+
+The following files are NOT licensed under MITNC-1.0 and remain governed
+solely by their original upstream licenses:
+
+- mdBook default theme files and assets generated/copied into `book/`
+  (e.g., book.js, searcher.js, toc.js, default CSS, highlight themes):
+  Mozilla Public License 2.0 (MPL-2.0).
+
+- Bundled third-party components (as applicable):
+  - Font Awesome: CC BY 4.0
+  - highlight.js: BSD-3-Clause
+  - clipboard.js / elasticlunr.js / mark.js: MIT
+  - Open Sans: Apache-2.0
+  - Source Code Pro: SIL Open Font License 1.1
+
+The Anthropic restriction in Part A does NOT modify, limit, or revoke the
+rights granted to any party under the upstream licenses of Third-Party
+Assets. Original copyright notices, license headers, and license texts of
+Third-Party Assets must be preserved. If you modify any MPL-2.0-covered file,
+those modifications to that file remain subject to MPL-2.0.
